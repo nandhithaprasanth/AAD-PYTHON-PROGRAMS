@@ -1,0 +1,11 @@
+Extracted Parameters:
+a = 2
+b = 2
+f(n) = n
+
+Applying Master's Theorem:
+log_b(a) = 1.0000
+Degree of f(n) = 1
+
+Case 2 applies.
+Final Time complexity = Θ(n^1 log n)
